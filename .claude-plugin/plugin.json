@@ -1,0 +1,9 @@
+{
+  "name": "viral-agents",
+  "description": "A 6-stage viral content engine: pattern analysis, hook writing, retention engineering, series architecture, format hunting, and post-viral conversion. Built for content creators who treat virality as science, not luck.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Diego Botezelli",
+    "email": "info@drbotezelli.com"
+  }
+}
